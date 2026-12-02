@@ -1,0 +1,9 @@
+{
+  "name": "meme-live-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Read-only live Solana meme team dashboard",
+  "main": "server.js",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.js" }
+}

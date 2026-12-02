@@ -1,0 +1,16 @@
+# Blueprint for a single FREE web service. Do not add paid disks, workers, or databases.
+services:
+  - type: web
+    name: meme-live-dashboard
+    runtime: node
+    plan: free
+    buildCommand: "echo ready"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: ACCESS_CODE
+        sync: false
+      - key: INGEST_SECRET
+        sync: false
